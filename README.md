@@ -164,6 +164,8 @@ F_db    = 10*log10(F)
 | Drain current | 1.57 mA | 1.57 mA |
 | DC power (drain branch) | 2.8 mW | 2.8 mW |
 
+<img width="1056" height="536" alt="image" src="https://github.com/user-attachments/assets/6c460f32-fc2c-422c-8abb-5994f4b24e3a" />
+
 <img width="566" height="268" alt="image" src="https://github.com/user-attachments/assets/b75188cf-eb56-4ae6-a6de-434483a72946" />
 
 M1 is in saturation (VDS = 1.11 V > VGS − Vt0 ≈ 0.24 V). The bias divider draws a further 10 µA.
