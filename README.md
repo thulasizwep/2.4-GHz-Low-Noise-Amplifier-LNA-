@@ -2,15 +2,7 @@
 
 | | |
 |---|---|
-| **Author(s)** | `[Name, student ID]` |
-| **Course** | `[Course code and name]` |
-| **Supervisor** | `[Supervisor name]` |
-| **Institution** | `[Department, university]` |
-| **Date** | `[Submission date]` |
 
-## Declaration
-
-`[Insert your department's declaration of authorship, including any required statement on the use of AI tools.]`
 
 ## Abstract
 
@@ -82,11 +74,14 @@ The cascode transistor reduces the Miller effect of Cgd and improves isolation b
 
 ### 3.1 Topology
 
-![Cascode LNA schematic](cascode_lna_schematic.png)
+<img width="1923" height="1444" alt="image" src="https://github.com/user-attachments/assets/5cbaa9cd-419d-41e7-87f4-63b31773dc9b" />
+
 
 *Figure 1. Circuit topology. Cex, Cd and the inductor loss resistors (Table 2) were added later and are not shown.*
 
-![Qucs schematic](images/qucs_schematic.png)
+
+<img width="1249" height="550" alt="image" src="https://github.com/user-attachments/assets/304968c8-f5d9-4d5b-8874-e60bc9443d17" />
+
 
 *Figure 2. Final simulation schematic in Qucs.*
 
@@ -173,11 +168,13 @@ M1 is in saturation (VDS = 1.11 V > VGS − Vt0 ≈ 0.24 V). The bias divider dr
 
 ### 4.2 RF performance
 
-![S-parameters](images/s_parameters.png)
+<img width="1233" height="550" alt="image" src="https://github.com/user-attachments/assets/c7c6cd51-c4d8-46d3-a947-388070b5385e" />
+
 
 *Figure 3. S11, S21 and S22 against frequency.*
 
-![Noise figure](images/noise_figure.png)
+<img width="1408" height="808" alt="image" src="https://github.com/user-attachments/assets/232fc5e5-6280-423b-94f2-2f1eb08d8fc5" />
+
 
 *Figure 4. Noise figure against frequency.*
 
